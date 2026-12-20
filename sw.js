@@ -1,6 +1,6 @@
 // 로또·연금복권 번호 추출기 — 오프라인 지원
 // 이 파일은 export_web.py 가 만듭니다. 직접 고치지 마세요.
-const CACHE = "lotto-20261220-5e169340be9b";
+const CACHE = "lotto-20261220-9cc9cd5d11cd";
 const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 // 설치: 페이지와 아이콘을 통째로 저장해 둔다
